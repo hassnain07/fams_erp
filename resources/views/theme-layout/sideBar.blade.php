@@ -21,7 +21,20 @@
             <div class="text-truncate" data-i18n="Dashboards">Dashboard</div>
         </a>
       </li> 
-      
+      <li class="menu-item">
+        <a href="javascript:void(0);" class="menu-link menu-toggle">
+          <i class="menu-icon tf-icons bx bx-home-smile"></i>
+          <div class="text-truncate" data-i18n="Dashboards">Academic Operations</div>
+        </a>
+        <ul class="menu-sub">
+          <li class="menu-item {{ Route::is('users.index') ? 'active' : '' }}">
+            <a href="{{ route('users.index') }}" class="menu-link">
+              <div class="text-truncate" data-i18n="Analytics">Rooms</div>
+            </a>
+          </li>
+          
+        </ul>
+      </li>
     
 
     
